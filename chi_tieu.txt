@@ -1,0 +1,7 @@
+DANH SÁCH CHI TIÊU
+Tên: ip17, Giá: 32000000.0 VNĐ
+Tên: macbook air, Giá: 21000000.0 VNĐ
+Tên: laptop, Giá: 15000000.0 VNĐ
+
+Tổng số tiền: 68000000.0 VNĐ
+Món hàng đắt nhất: ip17 - 32000000.0 VNĐ
